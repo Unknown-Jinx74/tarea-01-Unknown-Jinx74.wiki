@@ -142,7 +142,7 @@ los 3 mas recientes son Ruby(lanzado en 1995), PHP(creado en 1994 y lanzado en 1
 Por su simplicidad y velocidad, COBOL sigue siendo usado debido a ser un lenguaje simple que toma muchas palabras del ingles y es de facil lectura. Por otro lado, FORTRAN por su rendimiento imbatible para cálculos matemáticos pesados y décadas de base de código científico. 
 
 ### ¿Cómo comprobó que la información encontrada era confiable?
-Leyendo en siios web y manuales oficiales y comparando esa información con la presentada por la inteligencia artificial. De este modo, nos aseguramos de la veracidad de los datos dados.
+Leyendo en siTios web y manuales oficiales y comparando esa información con la presentada por la inteligencia artificial. De este modo, nos aseguramos de la veracidad de los datos dados.
 
 ---
 
