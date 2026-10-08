@@ -10,6 +10,8 @@
 | ¿Se sigue utilizando? | Sí. Es uno de los lenguajes más populares a nivel global en la academia y la industria tecnológica |
 | Ejemplo de uso | Entrenamiento de modelos de aprendizaje automático con bibliotecas como PyTorch o Scikit-learn |
 
+### fuente: Python institute
+### https://pythoninstitute-org.translate.goog/about-python?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc
 ---
 
 ### Java
@@ -24,8 +26,9 @@
 | ¿Se sigue utilizando? | Sí. Sostiene gran parte de la infraestructura financiera y backend empresarial del mundo |
 | Ejemplo de uso | Procesamiento de pagos seguros y transferencias interbancarias en plataformas financieras |
 
+### fuente: Historia del lenguaje de programación C: ¿por qué sigue estando tan presente?
+### http://dinahosting.com/blog/historia-del-lenguaje-de-programacion-c-por-que-sigue-estando-tan-presente/
 ---
-
 ### C
 
 | Aspecto | Información |
@@ -37,6 +40,7 @@
 | ¿Para qué se utiliza actualmente? | Desarrollo de kernels de sistemas operativos, drivers de dispositivos, firmware y sistemas embebidos (IoT) |
 | ¿Se sigue utilizando? | Sí. Permanece como el estándar principal para desarrollo de software de sistemas cercano al hardware |
 | Ejemplo de uso | Desarrollo y mantenimiento del núcleo (kernel) del sistema operativo Linux |
+
 
 ---
 
@@ -52,6 +56,8 @@
 | ¿Se sigue utilizando? | Sí. Es el estándar en entornos donde la latencia baja y el control de recursos son fundamentales |
 | Ejemplo de uso | Construcción de motores gráficos y simulación de físicas en Unreal Engine para videojuegos |
 
+### fuente: History of C++
+### https://www.geeksforgeeks.org/cpp/history-of-c/?_x_tr_hist=true
 ---
 
 ### PHP
@@ -66,6 +72,8 @@
 | ¿Se sigue utilizando? | Sí. Impulsa una gran porción de la web pública mundial a través de plataformas CMS y tiendas online |
 | Ejemplo de uso | Creación y administración de blogs y tiendas en línea estructuradas sobre WordPress |
 
+### fuente: PHP Documentation
+### https://www.php.net/manual/es/introduction.php
 ---
 
 ### Ruby
@@ -80,6 +88,8 @@
 | ¿Se sigue utilizando? | Sí. Mantiene relevancia sólida en empresas SaaS, startups y productos reconocidos como GitHub y Shopify |
 | Ejemplo de uso | Desarrollo del backend de plataformas web de comercio electrónico y gestión de catálogos |
 
+### fuente: Acerca de Ruby
+### https://www.ruby-lang.org/es/about/
 ---
 
 ### FORTRAN / FORTRAN 90
@@ -94,6 +104,8 @@
 | ¿Se sigue utilizando? | Sí. Domina el cómputo de alto rendimiento (HPC) y la computación científica por la optimización de sus compiladores |
 | Ejemplo de uso | Ejecución de simulaciones numéricas para predecir trayectorias de tormentas y huracanes |
 
+### fuente: Fortran: Lenguaje de programación paralelo y de alto rendimiento
+### https://fortran-lang.org/es/
 ---
 
 ### Pascal
@@ -108,6 +120,8 @@
 | ¿Se sigue utilizando? | Sí. Su uso moderno es de nicho, principalmente en sistemas heredados y aplicaciones construidas con Delphi |
 | Ejemplo de uso | Mantenimiento de programas de contabilidad y control de inventarios creados para empresas medianas en Delphi |
 
+### fuente: Pascal computing language
+### https://www.britannica.com/technology/Pascal-computer-language
 ---
 
 ### COBOL
@@ -122,26 +136,16 @@
 | ¿Se sigue utilizando? | Sí. Ejecuta millones de transacciones financieras diarias que conllevan alto riesgo y costo operativo para migrar |
 | Ejemplo de uso | Cierre nocturno y conciliación masiva de saldos en cuentas de bancos comerciales sobre mainframes |
 
-## Fuentes de investigación
+### fuente: El lenguaje de programación COBOL
+### https://museo.inf.upv.es/cobol/
 
 
 
-
-
-
-
-
-
-
-
-
-
-## Preguntas finales
-Responda con sus propias palabras:
-¿Cuál es el lenguaje más antiguo de los investigados?
-Fortran
-¿Cuál es el lenguaje más reciente?
-de 1995, los mas recientes son Java, PHP y Ruby y salieron el mismo año
-¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
-
-¿Cómo comprobó que la información encontrada era confiable?
+### ¿Cuál es el lenguaje más antiguo de los investigados?
+Fortran, debido a que es considerado el primer lenguaje de programación de alto nivel de la historia desarrollado por IBM en 1957.
+### ¿Cuál es el lenguaje más reciente?
+los 3 mas recientes son Ruby(lanzado en 1995), PHP(creado en 1994 y lanzado en 1995) y java (Beta pública lanzada en 1996).
+### ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+Por su simplicidad y velocidad, COBOL sigue siendo usado debido a ser un lenguaje simple que toma muchas palabras del ingles y es de facil lectura. Por otro lado, FORTRAN por su rendimiento imbatible para cálculos matemáticos pesados y décadas de base de código científico. 
+### ¿Cómo comprobó que la información encontrada era confiable?
+Leyendo en siios web y manuales oficiales y comparando esa información con la presentada por la inteligencia artificial. De este modo, nos aseguramos de la veracidad de los datos dados.
