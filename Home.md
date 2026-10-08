@@ -132,7 +132,7 @@ Tema: Historia de los lenguajes de programación
 
 ## Preguntas finales
 
-### ¿Cuál es el lenguaje más antiguo de los investigados?
+¿Cuál es el lenguaje más antiguo de los investigados?
 Fortran, debido a que es considerado el primer lenguaje de programación de alto nivel de la historia desarrollado por IBM en 1957.
 
 ### ¿Cuál es el lenguaje más reciente?
