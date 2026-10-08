@@ -135,13 +135,13 @@ Tema: Historia de los lenguajes de programación
 ¿Cuál es el lenguaje más antiguo de los investigados?
 Fortran, debido a que es considerado el primer lenguaje de programación de alto nivel de la historia desarrollado por IBM en 1957.
 
-### ¿Cuál es el lenguaje más reciente?
+¿Cuál es el lenguaje más reciente?
 los 3 mas recientes son Ruby(lanzado en 1995), PHP(creado en 1994 y lanzado en 1995) y java (Beta pública lanzada en 1996).
 
-### ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
 Por su simplicidad y velocidad, COBOL sigue siendo usado debido a ser un lenguaje simple que toma muchas palabras del ingles y es de facil lectura. Por otro lado, FORTRAN por su rendimiento imbatible para cálculos matemáticos pesados y décadas de base de código científico. 
 
-### ¿Cómo comprobó que la información encontrada era confiable?
+¿Cómo comprobó que la información encontrada era confiable?
 Leyendo en siTios web y manuales oficiales y comparando esa información con la presentada por la inteligencia artificial. De este modo, nos aseguramos de la veracidad de los datos dados.
 
 ---
