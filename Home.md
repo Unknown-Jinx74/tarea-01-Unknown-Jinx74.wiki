@@ -1,3 +1,7 @@
+Tarea N°1
+Integrantes: Cristian Abad y Pablo Córdova
+Tema: Historia de los lenguajes de programación
+
 ### Python
 
 | Aspecto | Información |
