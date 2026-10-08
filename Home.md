@@ -148,11 +148,11 @@ Leyendo en siTios web y manuales oficiales y comparando esa información con la 
 
 ## Bibliografía
 
-* **Python:** [Python institute](https://pythoninstitute-org.translate.goog/about-python?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc)
-* **Java / C:** [Historia del lenguaje de programación C: ¿por qué sigue estando tan presente?](http://dinahosting.com/blog/historia-del-lenguaje-de-programacion-c-por-que-sigue-estando-tan-presente/)
-* **C++:** [History of C++](https://www.geeksforgeeks.org/cpp/history-of-c/?_x_tr_hist=true)
-* **PHP:** [PHP Documentation](https://www.php.net/manual/es/introduction.php)
-* **Ruby:** [Acerca de Ruby](https://www.ruby-lang.org/es/about/)
-* **FORTRAN:** [Fortran: Lenguaje de programación paralelo y de alto rendimiento](https://fortran-lang.org/es/)
-* **Pascal:** [Pascal computing language](https://www.britannica.com/technology/Pascal-computer-language)
-* **COBOL:** [El lenguaje de programación COBOL](https://museo.inf.upv.es/cobol/)
+* Python institute: https://pythoninstitute-org.translate.goog/about-python?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc
+* Historia del lenguaje de programación C: ¿por qué sigue estando tan presente?: http://dinahosting.com/blog/historia-del-lenguaje-de-programacion-c-por-que-sigue-estando-tan-presente/
+* History of C++: https://www.geeksforgeeks.org/cpp/history-of-c/?_x_tr_hist=true
+* PHP Documentation: https://www.php.net/manual/es/introduction.php
+* Acerca de Ruby: https://www.ruby-lang.org/es/about/
+* Fortran: Lenguaje de programación paralelo y de alto rendimiento: https://fortran-lang.org/es/
+* Pascal computing language: https://www.britannica.com/technology/Pascal-computer-language
+* El lenguaje de programación COBOL: https://museo.inf.upv.es/cobol/
