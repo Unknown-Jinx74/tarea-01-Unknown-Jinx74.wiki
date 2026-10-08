@@ -11,7 +11,7 @@
 | Ejemplo de uso | Entrenamiento de modelos de aprendizaje automático con bibliotecas como PyTorch o Scikit-learn |
 
 ### fuente: Python institute
-### https://pythoninstitute-org.translate.goog/about-python?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc
+https://pythoninstitute-org.translate.goog/about-python?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc
 ---
 
 ### Java
@@ -27,7 +27,7 @@
 | Ejemplo de uso | Procesamiento de pagos seguros y transferencias interbancarias en plataformas financieras |
 
 ### fuente: Historia del lenguaje de programación C: ¿por qué sigue estando tan presente?
-### http://dinahosting.com/blog/historia-del-lenguaje-de-programacion-c-por-que-sigue-estando-tan-presente/
+http://dinahosting.com/blog/historia-del-lenguaje-de-programacion-c-por-que-sigue-estando-tan-presente/
 ---
 ### C
 
@@ -57,7 +57,7 @@
 | Ejemplo de uso | Construcción de motores gráficos y simulación de físicas en Unreal Engine para videojuegos |
 
 ### fuente: History of C++
-### https://www.geeksforgeeks.org/cpp/history-of-c/?_x_tr_hist=true
+https://www.geeksforgeeks.org/cpp/history-of-c/?_x_tr_hist=true
 ---
 
 ### PHP
@@ -73,7 +73,7 @@
 | Ejemplo de uso | Creación y administración de blogs y tiendas en línea estructuradas sobre WordPress |
 
 ### fuente: PHP Documentation
-### https://www.php.net/manual/es/introduction.php
+https://www.php.net/manual/es/introduction.php
 ---
 
 ### Ruby
@@ -89,7 +89,7 @@
 | Ejemplo de uso | Desarrollo del backend de plataformas web de comercio electrónico y gestión de catálogos |
 
 ### fuente: Acerca de Ruby
-### https://www.ruby-lang.org/es/about/
+https://www.ruby-lang.org/es/about/
 ---
 
 ### FORTRAN / FORTRAN 90
@@ -105,7 +105,7 @@
 | Ejemplo de uso | Ejecución de simulaciones numéricas para predecir trayectorias de tormentas y huracanes |
 
 ### fuente: Fortran: Lenguaje de programación paralelo y de alto rendimiento
-### https://fortran-lang.org/es/
+https://fortran-lang.org/es/
 ---
 
 ### Pascal
@@ -121,7 +121,7 @@
 | Ejemplo de uso | Mantenimiento de programas de contabilidad y control de inventarios creados para empresas medianas en Delphi |
 
 ### fuente: Pascal computing language
-### https://www.britannica.com/technology/Pascal-computer-language
+https://www.britannica.com/technology/Pascal-computer-language
 ---
 
 ### COBOL
@@ -137,7 +137,7 @@
 | Ejemplo de uso | Cierre nocturno y conciliación masiva de saldos en cuentas de bancos comerciales sobre mainframes |
 
 ### fuente: El lenguaje de programación COBOL
-### https://museo.inf.upv.es/cobol/
+https://museo.inf.upv.es/cobol/
 
 
 
